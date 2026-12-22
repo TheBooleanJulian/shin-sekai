@@ -3,7 +3,8 @@
 **Document:** Consolidated Game Development Document (GDD)
 **Version:** 1.8
 **Date:** 22 December 2026
-**Status:** Living pre-production baseline; not an implementation handover.
+**Status:** Living pre-production baseline; not an implementation handover.  
+**Rights:** © 2026 Julian Cheung (TheBooleanJulian). All rights reserved. See [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md).
 
 ## Repository and dependency relationship
 
