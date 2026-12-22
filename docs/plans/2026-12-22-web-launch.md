@@ -12,7 +12,8 @@ Expressway (TPE) is the stretch both games use.
    made driving optional.
 2. **Stack:** Three.js, TypeScript, Vite and Rapier, with plain HTML menus. No React or Zustand for now.
 3. **Sharing:** prove driving inside Straits Run, then extract a small versioned package. No direct imports between games.
-4. **Repository:** private at first, because the story is autobiographical.
+4. **Repository:** public (Julian's decision, 22 December 2026, replacing the earlier plan to start private). Keep private story
+   sources, real names and personal details out of the repository.
 
 ## Steps
 
