@@ -1,8 +1,8 @@
 # SHIN SEKAI (新世界)
 
 **Document:** Consolidated Game Development Document (GDD)
-**Version:** 1.8
-**Date:** 22 December 2026
+**Version:** 1.9
+**Date:** 23 December 2026
 **Status:** Living pre-production baseline; not an implementation handover.  
 **Rights:** © 2026 Julian Cheung (TheBooleanJulian). All rights reserved. See [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md).
 
@@ -34,7 +34,7 @@ SHIN SEKAI lives in its own Git repository. STRAITS RUN is developed first in a 
 
 ## 1. High concept
 
-**SHIN SEKAI (新世界)** is a browser-based third-person exploration and social sandbox set in **Swinkwun**, a fictional Singapore heartland town spatially modelled on Sengkang. Players explore a detailed urban environment, meet its residents, take photographs, drive, complete missions and accompany JULES, an electronic sidekick investigating the incomplete archive of her creator.
+**SHIN SEKAI (新世界)** is a browser-based third-person exploration and social sandbox set in **Sengkang**, a Singapore heartland town, using its real place names. Players explore a detailed urban environment, meet its residents, take photographs, drive, complete missions and accompany JULES, an electronic sidekick investigating the incomplete archive of her creator.
 
 The experience blends:
 - Experimental simulation.
@@ -113,7 +113,7 @@ A nickname attached to a public submission is not a verified identity. Public su
 ## 7. MVP boundaries
 
 ### Candidate MVP
-- A playable Swinkwun map blockout based on Sengkang's four-neighbourhood structure; exact playable boundary remains to be validated; real-world scale is the initial baseline, with no compression solely to accommodate faster driving.
+- A playable Sengkang map blockout based on the town's four-neighbourhood structure; exact playable boundary remains to be validated; real-world scale is the initial baseline, with no compression solely to accommodate faster driving.
 - One complete opening questline.
 - Controllable player character.
 - JULES companion with authored dialogue and contextual behaviours.
@@ -156,7 +156,7 @@ A nickname attached to a public submission is not a verified identity. Public su
 
 ## 10. Open decisions
 
-- Final Swinkwun playable boundary and detailed street/blockout plan; any geographic compression requires evidence from playtesting or technical constraints.
+- Final Sengkang playable boundary and detailed street/blockout plan; any geographic compression requires evidence from playtesting or technical constraints.
 - Exact sequence and arcs of the major questlines.
 - Whether the main story has a defined ending.
 - Full free-roam activity loop.
@@ -172,9 +172,11 @@ A nickname attached to a public submission is not a verified identity. Public su
 
 ## 1. Setting concept
 
-**Swinkwun** is the fictional Singapore heartland town in which SHIN SEKAI takes place. Its primary real-world spatial reference is **Sengkang, Singapore**. The intent is now to follow Sengkang's recognisable town structure and neighbourhood relationships much more closely than the earlier abstract district concept.
+**Sengkang, Singapore** is where SHIN SEKAI takes place, under its real name. The intent is to follow the town's recognisable structure and neighbourhood relationships much more closely than the earlier abstract district concept.
 
-Swinkwun is a fictionalised adaptation, not a one-to-one reconstruction. Preserve the broad geography, relative placement of neighbourhoods, road hierarchy, transport corridors, parks and waterways. Fictionalise the town name, building identities, signage, businesses, detailed block layouts and selected landmarks. Use real-world distances and relative proportions as the initial baseline. Do not compress geography merely because players can drive faster than ordinary road users. Any later scale adjustment must be justified by playtesting, map-boundary decisions or technical constraints, while preserving the underlying structure.
+**Place names (decided 23 December 2026):** towns, neighbourhoods, roads, waterways and parks keep their actual names in the game, on signs, maps and in dialogue. This replaces the earlier invented place names. Businesses, malls, brands, vehicles, organisations and people in the story stay fictional.
+
+The game is an adaptation, not a one-to-one reconstruction. Preserve the broad geography, relative placement of neighbourhoods, road hierarchy, transport corridors, parks and waterways. Fictionalise building identities, businesses, shop signage, detailed block layouts and selected landmarks. Use real-world distances and relative proportions as the initial baseline. Do not compress geography merely because players can drive faster than ordinary road users. Any later scale adjustment must be justified by playtesting, map-boundary decisions or technical constraints, while preserving the underlying structure.
 
 ## 2. Geographic reference and scale
 
@@ -189,9 +191,9 @@ The map should not become a generic square grid. Trace the real planning map at 
 
 ## 3. Four-neighbourhood structure
 
-**Established:** Swinkwun follows Sengkang's four principal neighbourhood arrangement. Their relative positions and relationships should be recognisable in the blockout.
+**Established:** the map follows Sengkang's four principal neighbourhoods. Their relative positions and relationships should be recognisable in the blockout.
 
-The four Sengkang neighbourhoods remain the **geographic reference areas only**. Their names will not be used as in-world neighbourhood names. The corresponding Swinkwun neighbourhoods are currently unnamed; do not invent names or display Rivervale, Compassvale, Anchorvale or Fernvale on in-game signage or UI.
+The neighbourhoods are called **Rivervale, Compassvale, Anchorvale and Fernvale** in the game, on signage, maps and UI, as in real life.
 
 Use the real neighbourhood boundaries and relationships as a tracing/reference layer during map blockout. The four areas are not equal quadrants. Preserve their distinct shapes, adjacency, relative scale and relationship to local centres, roads, parks and waterways as shown in the HDB town-planning maps.
 
@@ -226,7 +228,7 @@ The initial deliverable is a drivable geographical skeleton. Road widths, juncti
 
 ## 6. Road network — follow the Sengkang hierarchy
 
-**Established:** Use Sengkang's real road hierarchy and broad corridor arrangement as the basis for Swinkwun's road network. The previous abstract north-south/east-west grid diagram is withdrawn as a literal layout.
+**Established:** Use Sengkang's real road hierarchy and broad corridor arrangement as the basis for the game's road network. The previous abstract north-south/east-west grid diagram is withdrawn as a literal layout.
 
 Preserve the distinction between:
 1. **Major town corridors:** broad east-west and north-south routes connecting neighbourhoods and linking the town to surrounding areas.
@@ -235,7 +237,7 @@ Preserve the distinction between:
 4. **Internal access and service roads:** provide access to loading, carparks, maintenance areas and selected facilities.
 5. **Pedestrian/cycling routes:** form a parallel network through precincts, parks, linkways and waterways; do not treat them as leftover road verges.
 
-Use the HDB Sengkang Town Design Guide road map as the reference for major corridor alignments and local street logic. Preserve the recognisable Sengkang-style road naming pattern, replacing the town prefix with **Swinkwun** and retaining cardinal-direction distinctions wherever they fit the traced layout. Candidate in-world forms include **Swinkwun East Road**, **Swinkwun West Road**, **Swinkwun East Avenue**, **Swinkwun West Avenue**, **Swinkwun East Way**, **Swinkwun West Way** and **Pwangwu Road** (the fictional counterpart to the real-world Punggol Road name). These are naming-pattern examples, not a final street register. Retain north/south/east/west orientation in road names, map labels and wayfinding wherever practical. Do not force a directional suffix onto a road whose real-world alignment or local naming logic does not support it.
+Use the HDB Sengkang Town Design Guide road map as the reference for major corridor alignments and local street logic. Use the actual road names, for example **Sengkang East Road**, **Sengkang West Road**, **Sengkang East Avenue**, **Sengkang West Avenue**, **Sengkang East Way**, **Sengkang West Way** and **Punggol Road**. These are examples, not a final street register. Take names from the map data rather than composing them.
 
 For driving gameplay, preserve connected routes and junction logic while simplifying lane counts, signals and traffic where necessary. **Do not compress the town solely to compensate for higher player vehicle speeds.** First test the traced real-world distances with arcade-style driving. As provisional tuning ranges, ordinary urban cruising may sit around 50–70 km/h, faster arterial-road travel around 80–110 km/h, and an optional arcade upper range around 120–160 km/h. These are gameplay targets, not legal road speeds or final vehicle specifications. Adjust acceleration, braking, camera look-ahead, traffic density and junction visibility to make higher speeds manageable. Include realistic Singapore features: left-hand traffic, HDB multi-storey carparks, surface parking, drop-off bays, bus bays, service access, sheltered pedestrian crossings and local residential streets. Avoid converting every corridor into a wide highway.
 
@@ -244,16 +246,16 @@ For driving gameplay, preserve connected routes and junction logic while simplif
 Use the HDB Sengkang Town Design Guide's key-corridor map as the primary alignment reference. It identifies four east-west corridors (Sengkang West Way, Sengkang East Way, Sengkang West Avenue and Sengkang East Avenue), three north-south corridors (Sengkang West Road, Sengkang East Road and Punggol Road), and the Sengkang Central corridor through the town centre. The HDB guide also distinguishes expressways, major/minor arterial roads and primary access roads; preserve that hierarchy in the blockout rather than treating every road as equal.
 
 **Priority A — draw first (continuous drivable skeleton):**
-- **Swinkwun West Road** — western north-south spine.
-- **Swinkwun West Way** and **Swinkwun West Avenue** — western/east-west cross-town connections.
-- **Swinkwun East Road** — eastern north-south spine.
-- **Swinkwun East Way** and **Swinkwun East Avenue** — eastern/east-west cross-town connections.
-- **Pwangwu Road** — renamed from the real-world Punggol Road reference; preserve its role as a north-south corridor and connection toward Pwangwu.
-- **Swinkwun Central** — town-centre connector, preserving the relationship between the central node and the wider north-south movement corridor.
+- **Sengkang West Road** — western north-south spine.
+- **Sengkang West Way** and **Sengkang West Avenue** — western/east-west cross-town connections.
+- **Sengkang East Road** — eastern north-south spine.
+- **Sengkang East Way** and **Sengkang East Avenue** — eastern/east-west cross-town connections.
+- **Punggol Road** — preserve its role as a north-south corridor and connection toward Punggol.
+- **Sengkang Central** — town-centre connector, preserving the relationship between the central node and the wider north-south movement corridor.
 
 **Priority B — add where needed to make the primary network legible and connected:**
-- **Swinkwun East Drive** and other major east-side connectors.
-- **Bwonkwek Drive** and **Bwonkwek Green** as southern gateway/context roads where they connect to the chosen playable boundary. These are the fictional names for the Buangkok references; retain the real alignments first.
+- **Sengkang East Drive** and other major east-side connectors.
+- **Buangkok Drive** and **Buangkok Green** as southern gateway/context roads where they connect to the chosen playable boundary. Retain the real alignments first.
 - The principal ramps, slip roads and flyover connections that make the TPE and town arterials understandable. Simplify interchange geometry for playability, but preserve which roads connect.
 
 **Priority C — regional context, not necessarily fully playable:**
@@ -263,26 +265,26 @@ Use the HDB Sengkang Town Design Guide's key-corridor map as the primary alignme
 **Tracing rules:**
 1. Trace road centre-lines and junction topology before assigning widths, lanes or traffic signals.
 2. Preserve the actual bends, offsets, staggered junctions, flyovers and non-grid connections that make Sengkang recognisable.
-3. Keep the four geographic neighbourhood areas visible as non-labelled planning overlays during blockout; do not display the real neighbourhood names in-world.
-4. Mark the town-centre node, Selara Mall reference location, Sengkang Riverside Park reference area and Pwangwu-facing edge as orientation anchors, not as detailed buildings.
+3. Keep the four geographic neighbourhood areas visible as labelled planning overlays during blockout, using their real names.
+4. Mark the town-centre node, Selara Mall reference location, Sengkang Riverside Park reference area and Punggol-facing edge as orientation anchors, not as detailed buildings.
 5. Add simplified water/green geometry alongside roads so that the road layout is not evaluated in a featureless plane.
-6. Use a separate in-world naming pass after alignment is approved. Retain **Swinkwun + East/West + Road/Way/Avenue** where the source alignment supports it; use **Pwangwu Road** for the Punggol Road counterpart.
-7. The first blockout is successful when the player can drive continuously between the main corridors and recognise the relative positions of the town centre, Selara Mall, Riverside Park and Pwangwu without needing detailed buildings.
+6. Label roads with their actual names from the map data once alignment is approved.
+7. The first blockout is successful when the player can drive continuously between the main corridors and recognise the relative positions of the town centre, Selara Mall, Riverside Park and Punggol without needing detailed buildings.
 
 **Do not infer exact road widths, lane counts, traffic volumes, turn restrictions or final boundary from the small user-supplied screenshot.** Those require a larger-scale tracing reference or a later map-data pass. The screenshot is an orientation aid; HDB's town-scale maps are the primary planning reference.
 
 ## 7. Waterways, parks and green corridors
 
-**In-world geographical naming:** The real-world Punggol area is renamed **Pwangwu** in SHIN SEKAI, and the real-world Buangkok area is renamed **Bwonkwek**. Where the real map uses Punggol as a place-name reference, use Pwangwu for the fictional setting (for example, Pwangwu-side waterway context and Pwangwu Road if that road is retained in the game). Keep real-world names such as Punggol only in development notes that explicitly describe the source geography.
+**Geographical naming:** Punggol, Buangkok, Serangoon and other surrounding areas keep their actual names, as do waterways, parks and roads.
 
-**Revision to earlier concept:** Do not assume Swinkwun has one generic canal running along the entire eastern boundary. Sengkang's actual reference landscape is more varied and includes reservoir/river edges, Sengkang Riverside Park, other parks/common greens and a connected park-connector network.
+**Revision to earlier concept:** Do not assume Sengkang has one generic canal running along the entire eastern boundary. Sengkang's actual reference landscape is more varied and includes reservoir/river edges, Sengkang Riverside Park, other parks/common greens and a connected park-connector network.
 
 Preserve the broad relationships between the town's residential areas, water bodies, parkland and green connectors. The fictional adaptation may simplify the exact hydrology, but it should feel like a coherent Singapore river/reservoir/park system rather than an invented straight canal boundary.
 
 Key reference landscape elements include:
-- Swinkwun Riverside Park (inspired by Sengkang Riverside Park) and its wetland character.
-- Waterway/reservoir edges associated with the **Pwangwu** side (the fictional counterpart to the real-world Punggol side).
-- The fictionalised Serangoon waterway corridor and its park/green relationship; use **Pwangwu** for the corresponding in-world outer district/area name where applicable.
+- Sengkang Riverside Park and its wetland character.
+- Waterway/reservoir edges associated with the **Punggol** side.
+- The Serangoon waterway corridor and its park/green relationship.
 - Neighbourhood parks and common greens distributed across the town.
 - Park connectors and cycling/walking paths that connect green assets across neighbourhoods.
 
@@ -290,7 +292,7 @@ For the playable map, use these as a connected landscape framework. Retain a wat
 
 ## 8. Transport map structure (mechanics deferred)
 
-**Established:** Swinkwun has one simplified elevated LRT loop, adapted from Sengkang's East/West loop arrangement. This is a deliberate simplification; do not reproduce two separate operational loops.
+**Established:** Sengkang has one simplified elevated LRT loop, adapted from Sengkang's East/West loop arrangement. This is a deliberate simplification; do not reproduce two separate operational loops.
 
 The loop should broadly connect the central interchange and the four neighbourhoods. Use a **hybrid alignment**: mostly around residential corridors, with inward deviations near the central town centre or major neighbourhood nodes where the real urban structure warrants it. It need not be a perfect circle or symmetrical ring.
 
@@ -300,7 +302,7 @@ The central MRT/bus interchange is a recognisable map anchor. Other transport fa
 
 ## 9. Vehicle-first free-roam circulation
 
-**Established direction:** Players can drive cars freely around Swinkwun, with accessible arcade-style handling and an open-world feel inspired by GTA, scaled to the town's Singapore heartland character. Driving is an important traversal option, not a replacement for walking.
+**Established direction:** Players can drive cars freely around Sengkang, with accessible arcade-style handling and an open-world feel inspired by GTA, scaled to the town's Singapore heartland character. Driving is an important traversal option, not a replacement for walking.
 
 Map implications:
 - Road connectivity and multiple routes between neighbourhoods are important.
@@ -317,7 +319,7 @@ Vehicle roster, traffic density, vehicle damage, ownership, persistence and mobi
 
 **Established default vehicle:** the **Mikuta Jaltis**, an original fictional hybrid four-door compact/midsize sedan inspired by the Toyota Corolla Altis. The name and vehicle identity are original to SHIN SEKAI. Do not use Toyota branding, badges or logos, and do not present the vehicle as an actual Toyota model.
 
-The Mikuta Jaltis should feel ordinary, practical and recognisably suited to Singapore: right-hand drive, left-hand road use, compact proportions, four doors, a modest boot and understated trim. Its default colour is silver. It should be easy to handle and park on Swinkwun's residential roads. Its hybrid identity does not require a detailed powertrain simulation; accessible arcade driving takes priority.
+The Mikuta Jaltis should feel ordinary, practical and recognisably suited to Singapore: right-hand drive, left-hand road use, compact proportions, four doors, a modest boot and understated trim. Its default colour is silver. It should be easy to handle and park on Sengkang's residential roads. Its hybrid identity does not require a detailed powertrain simulation; accessible arcade driving takes priority.
 
 **Established JULES behaviour:** JULES can summon/spawn a Mikuta Jaltis for the player at a nearby valid road-side or parking location, then ride in the passenger seat. The spawn must not obstruct traffic, pedestrians, entrances, mission triggers or accessible routes. When the player exits, JULES resumes her normal companion behaviour. This is a companion convenience feature, not a vehicle ownership or economy system.
 
@@ -378,7 +380,7 @@ Before detailed environment art:
 - Final LRT loop route and which stations are represented as visible landmarks.
 - Exact placement of the Accurova community event venue.
 - Which real-world facilities are retained, combined, renamed or omitted.
-- Final street register, building numbers and local landmark identities; retain the Swinkwun + cardinal-direction road naming pattern as much as practical.
+- Final street register, building numbers and local landmark identities; roads use their actual names.
 - Whether a school or dedicated learning centre is needed for the TutorJulian questline.
 - Vehicle roster beyond the Mikuta Jaltis, traffic density and driving implementation scope.
 - Detailed vehicle damage, persistence and mobile driving controls.
@@ -389,7 +391,7 @@ Before detailed environment art:
 - HDB, **Sengkang — Our Towns and Estates** — town history and key features: https://www.hdb.gov.sg/about-us/our-towns-and-estates/sengkang
 - HDB guide map references: page 13 (neighbourhood concept), page 14 (transport hierarchy), page 20 (key east-west, north-south and river corridors), page 23 (north-south corridors), and page 27 (key nodes and junctions).
 
-The Sengkang guide identifies four principal neighbourhoods (Rivervale, Compassvale, Anchorvale and Fernvale), a hierarchical transport/road network, and a connected parks/waterbodies/park-connector system. Swinkwun should preserve these planning relationships while fictionalising its identity and detailed assets.
+The Sengkang guide identifies four principal neighbourhoods (Rivervale, Compassvale, Anchorvale and Fernvale), a hierarchical transport/road network, and a connected parks/waterbodies/park-connector system. The game should preserve these planning relationships and names while fictionalising businesses and detailed assets.
 
 ---
 
@@ -1341,7 +1343,7 @@ The order and scope of these questlines remain open.
 
 ## 5. Immediate next design tasks
 
-1. Produce an annotated Swinkwun reference map and a scoped first playable area.
+1. Produce an annotated Sengkang reference map and a scoped first playable area.
 2. Define the MVP player journey and exact vertical-slice acceptance criteria.
 3. Specify desktop and mobile controls for on-foot, photography and driving.
 4. Establish player and JULES state/interaction diagrams.
@@ -1362,8 +1364,8 @@ The order and scope of these questlines remain open.
 - Browser-based, Singapore-inspired third-person open-world experience.
 - Desktop and mobile browsers are simultaneous MVP targets; mobile active play is landscape with touch controls.
 - Mid-range mobile devices are a target; quality settings must be adjustable.
-- The first playable district is based on major Sengkang roads, with fictionalised place names and authored geography.
-- District identity includes **Swinkwun**; **Pwangwu** and **Bwonkwek** are fictional regional names.
+- The first playable district is based on major Sengkang roads, with their actual place names and authored detail.
+- Places keep their actual names: Sengkang and its neighbourhoods Rivervale, Compassvale, Anchorvale and Fernvale, plus Punggol and Buangkok. Businesses, brands and people stay fictional.
 - The first map should be geographically recognisable in its road structure rather than compressed into an arbitrary small arena.
 - The default car is the fictional **Mikuta Jaltis**, a right-hand-drive hybrid compact/midsize sedan inspired by the role and proportions of a Corolla Altis, without Toyota branding.
 - Driving is an optional traversal activity alongside on-foot exploration; handling is arcade-oriented.
@@ -1395,7 +1397,7 @@ SHIN SEKAI and STRAITS RUN are separate products. Shared modules may include bro
 
 ## 4. Open items — do not treat as settled
 
-- Exact first playable boundary and annotated road map for Swinkwun.
+- Exact first playable boundary and annotated road map for Sengkang.
 - Exact world scale and district expansion boundaries after real-distance validation.
 - Player movement/animation details and accessibility controls.
 - NPC density, routine depth and dialogue localisation.

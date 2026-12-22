@@ -20,7 +20,7 @@ Expressway (TPE) is the stretch both games use.
 1. **Shared base, in Straits Run.** Road importer, generated road and collision, one car, chase camera, keyboard and
    touch controls, map streaming, quality presets. Test stretch: the TPE beside Sengkang.
    *Done when* a car drives it reliably on desktop and on a real mid-range phone.
-2. **Swinkwun you can drive.** Same importer on the major Sengkang roads with fictional names; junctions, simple water
+2. **Sengkang you can drive.** Same importer on the major Sengkang roads with their actual names; junctions, simple water
    and parks, block-shaped HDBs, landmarks; the Mikuta Jaltis with softer arcade settings.
    *Done when* you can drive between all the main corridors and recognise the town.
 3. **First public release: explore.** Walking, entering and leaving the car, building collision; JULES following,
