@@ -7,6 +7,9 @@ is no game code here yet. The driving and road-building code is being developed 
 - [Launch plan](docs/plans/2026-12-22-web-launch.md)
 - [Game design document](SHIN_SEKAI_GDD_v1_8.md)
 
+**Story, characters and other creative content: all rights reserved.** The licences below cover the software only. See
+[CONTENT-RIGHTS.md](CONTENT-RIGHTS.md).
+
 <!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
