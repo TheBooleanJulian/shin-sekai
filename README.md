@@ -1,11 +1,11 @@
 # Shin Sekai (新世界)
 
-Browser-based third-person exploration game set in Swinkwun, a fictional Singapore heartland town. Pre-production: there
+Browser-based third-person exploration game set in Sengkang, a Singapore heartland town. Pre-production: there
 is no game code here yet. The driving and road-building code is being developed first in
 [straits-run](https://github.com/TheBooleanJulian/straits-run).
 
 - [Launch plan](docs/plans/2026-12-22-web-launch.md)
-- [Game design document](SHIN_SEKAI_GDD_v1_8.md)
+- [Game design document](SHIN_SEKAI_GDD_v1_9.md)
 
 **Story, characters and other creative content: all rights reserved.** The licences below cover the software only. See
 [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md).

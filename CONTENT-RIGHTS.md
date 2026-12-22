@@ -9,7 +9,7 @@ They do **not** cover the creative content below, wherever it appears in this re
 
 - the story, world, quests, missions, dialogue and other narrative writing
 - the characters, including JULES, with their names, personalities, designs and likenesses
-- the original names and fictional places and brands, including Shin Sekai (新世界), Swinkwun and Mikuta Jaltis
+- the original names and fictional businesses and brands, including Shin Sekai (新世界), Selara Mall and Mikuta Jaltis (real place names are not claimed)
 - the game design document and the other documents in `docs/`
 - original art, 3D models, animation, music, voice and sound
 
