@@ -1,0 +1,17 @@
+[out:json][timeout:180];
+(
+  way(1.372,103.862,1.410,103.912)["highway"~"^(trunk|primary|secondary|tertiary|unclassified|residential|trunk_link|primary_link|secondary_link|tertiary_link)$"];
+  way(1.372,103.862,1.410,103.912)["leisure"~"^(park|garden|nature_reserve|playground|pitch|sports_centre|stadium)$"];
+  relation(1.372,103.862,1.410,103.912)["leisure"~"^(park|nature_reserve)$"];
+  way(1.372,103.862,1.410,103.912)["natural"="water"];
+  relation(1.372,103.862,1.410,103.912)["natural"="water"];
+  way(1.372,103.862,1.410,103.912)["waterway"~"^(river|canal|riverbank)$"];
+  way(1.372,103.862,1.410,103.912)["landuse"~"^(reservoir|basin)$"];
+  node(1.372,103.862,1.410,103.912)["railway"="station"];
+  way(1.372,103.862,1.410,103.912)["railway"="station"];
+  way(1.372,103.862,1.410,103.912)["amenity"~"^(hospital|community_centre|bus_station)$"];
+  node(1.372,103.862,1.410,103.912)["amenity"~"^(hospital|community_centre|bus_station)$"];
+  way(1.372,103.862,1.410,103.912)["shop"="mall"];
+  node(1.372,103.862,1.410,103.912)["shop"="mall"];
+);
+out body geom;
