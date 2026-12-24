@@ -60,3 +60,8 @@ Later: AI dialogue, traffic, weather, the LRT and the other four questlines.
 - Blocks are generated HDB-like slabs and point blocks along the roads, not real footprints, so no ODbL review is needed
   for them yet. Landmarks are stand-in boxes with labels.
 - MUSEKU hovers beside the car, holding the Accurova camera. Following on foot and riding along belong to step 3.
+- **24 December 2026:** the Aldis has Shin Sekai's own softer town tune (`src/town/car.ts`), on top of Straits Run's
+  car: about 40% of the pull, a planted rear, smoother steering, a softer ride and stronger brakes. On flat ground,
+  lifting off mid-corner at 70 km/h now drifts about 2 degrees where Straits Run's settings slide about 50; 0 to 60 km/h
+  takes about 3.7 s; it stops from 60 km/h in about 26 m; the handbrake turn and a 5 m turning radius at 20 km/h stay.
+  `tests/handling.test.ts` checks these with the game's physics. Nobody has driven it in a browser yet.
