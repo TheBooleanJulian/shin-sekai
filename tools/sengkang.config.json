@@ -1,0 +1,7 @@
+{
+  "box": { "south": 1.372, "west": 103.862, "north": 1.410, "east": 103.912, "note": "Sengkang, with Buangkok to the south and the Punggol edge to the north. Also used in tools/osm-sengkang-query.txt" },
+  "classes": ["trunk", "primary", "secondary", "tertiary", "trunk_link", "primary_link", "secondary_link", "tertiary_link"],
+  "alwaysNames": ["Sengkang Central", "Sengkang Square", "Compassvale Road", "Anchorvale Road", "Rivervale Drive", "Fernvale Road", "Seletar Road", "Buangkok Green", "Buangkok Drive"],
+  "corridors": ["Sengkang West Way", "Sengkang East Way", "Sengkang West Avenue", "Sengkang East Avenue", "Sengkang West Road", "Sengkang East Road", "Punggol Road", "Sengkang Central", "Sengkang East Drive", "Buangkok Drive", "Buangkok Green"],
+  "note": "classes: OpenStreetMap highway values kept as the town's major roads (GDD section 6: major roads first). alwaysNames: kept whatever their class. corridors: the GDD's key corridors; the importer reports any it can't find."
+}

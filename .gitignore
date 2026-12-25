@@ -5,3 +5,4 @@ dist/
 !.env.example
 desktop.ini
 *.log
+data/source/

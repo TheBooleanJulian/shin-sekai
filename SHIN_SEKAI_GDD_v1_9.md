@@ -4,6 +4,7 @@
 **Version:** 1.9
 **Date:** 23 December 2026
 **Status:** Living pre-production baseline; not an implementation handover.  
+**Updated 23 December 2026:** JULES is now MUSEKU, and the default car is the Doyoda Aldis, following Straits Run's naming.  
 **Rights:** © 2026 Julian Cheung (TheBooleanJulian). All rights reserved. See [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md).
 
 ## Repository and dependency relationship
@@ -34,7 +35,7 @@ SHIN SEKAI lives in its own Git repository. STRAITS RUN is developed first in a 
 
 ## 1. High concept
 
-**SHIN SEKAI (新世界)** is a browser-based third-person exploration and social sandbox set in **Sengkang**, a Singapore heartland town, using its real place names. Players explore a detailed urban environment, meet its residents, take photographs, drive, complete missions and accompany JULES, an electronic sidekick investigating the incomplete archive of her creator.
+**SHIN SEKAI (新世界)** is a browser-based third-person exploration and social sandbox set in **Sengkang**, a Singapore heartland town, using its real place names. Players explore a detailed urban environment, meet its residents, take photographs, drive, complete missions and accompany MUSEKU, an electronic sidekick investigating the incomplete archive of her creator.
 
 The experience blends:
 - Experimental simulation.
@@ -42,20 +43,20 @@ The experience blends:
 - Living archive.
 - A deeper narrative purpose revealed gradually.
 
-The game should initially feel like an inviting place to explore. Its larger autobiographical mystery emerges through the city, missions, photographs, records and JULES's evolving understanding.
+The game should initially feel like an inviting place to explore. Its larger autobiographical mystery emerges through the city, missions, photographs, records and MUSEKU's evolving understanding.
 
 ## 2. Design pillars
 
 1. **A living Singapore-inspired place:** recognisable local urban patterns, architecture, transport, sounds and social spaces.
 2. **Curiosity-led exploration:** players can roam without following a mission.
 3. **Photography as interaction:** observing, framing and documenting the world are central activities.
-4. **A companion with a narrative role:** JULES accompanies the player and gradually reconstructs her creator's history.
+4. **A companion with a narrative role:** MUSEKU accompanies the player and gradually reconstructs her creator's history.
 5. **A persistent shared archive:** individual sessions are temporary, but selected community contributions and aggregate world records persist.
 6. **Autobiographical storytelling:** the five domains are grounded in the creator's real history, with clear separation between fact and fictional adaptation.
 
 ## 3. Player experience
 
-The player arrives in SHIN SEKAI, creates a temporary avatar and nickname, meets JULES and begins helping her reconstruct an incomplete archive. The first questline introduces the archive and its five top-level domains. Subsequent questlines explore those domains in greater depth.
+The player arrives in SHIN SEKAI, creates a temporary avatar and nickname, meets MUSEKU and begins helping her reconstruct an incomplete archive. The first questline introduces the archive and its five top-level domains. Subsequent questlines explore those domains in greater depth.
 
 Outside missions, players should be able to:
 - Walk and explore.
@@ -63,7 +64,7 @@ Outside missions, players should be able to:
 - Take and review in-game photographs.
 - Drive a vehicle.
 - Discover environmental details.
-- Read the public logbook, noticeboard and JULES journal.
+- Read the public logbook, noticeboard and MUSEKU journal.
 - Contribute optional photographs or entries.
 
 ## 4. Narrative domains
@@ -87,10 +88,10 @@ These domains are introduced early, but their detailed histories are reserved fo
 - Missions coexist with free exploration.
 - No combat in the current design.
 - Free-roam car driving is an important traversal option, with accessible arcade handling and a compact Singapore-inspired road network.
-- The default vehicle is the **Mikuta Jaltis**, an original fictional hybrid sedan inspired by the Toyota Corolla Altis; do not use Toyota branding, badges or logos.
-- JULES can summon/spawn a Mikuta Jaltis at a nearby safe location and ride as the player's passenger.
+- The default vehicle is the **Doyoda Aldis**, a hybrid saloon modelled on the Toyota Corolla Altis with a sound-alike name, as in Straits Run; do not use Toyota branding, badges or logos.
+- MUSEKU can summon/spawn a Doyoda Aldis at a nearby safe location and ride as the player's passenger.
 - No persistent player XP or permanent character unlocks.
-- Mission outcomes contribute to global records, logbook entries and curated JULES knowledge.
+- Mission outcomes contribute to global records, logbook entries and curated MUSEKU knowledge.
 - No real-time synchronisation of visitor avatars in the MVP.
 
 ## 6. Session and persistence model
@@ -103,7 +104,7 @@ These domains are introduced early, but their detailed histories are reserved fo
 
 **Persistent shared world:**
 - Approved public logbook entries and photographs.
-- Curated JULES journal/memories.
+- Curated MUSEKU journal/memories.
 - Community noticeboard.
 - Aggregate city and mission statistics.
 - Shared discoveries and selected world records.
@@ -116,7 +117,7 @@ A nickname attached to a public submission is not a verified identity. Public su
 - A playable Sengkang map blockout based on the town's four-neighbourhood structure; exact playable boundary remains to be validated; real-world scale is the initial baseline, with no compression solely to accommodate faster driving.
 - One complete opening questline.
 - Controllable player character.
-- JULES companion with authored dialogue and contextual behaviours.
+- MUSEKU companion with authored dialogue and contextual behaviours.
 - Basic NPCs and interactions.
 - Photography capture and review.
 - Automated post-production cutscene sequence.
@@ -150,7 +151,7 @@ A nickname attached to a public submission is not a verified identity. Public su
 - The first questline is satisfying on its own and creates curiosity about later domains.
 - Players can enjoy free exploration without being forced into missions.
 - Photography feels meaningful and understandable to non-photographers.
-- JULES feels present in the world rather than like a floating chatbot.
+- MUSEKU feels present in the world rather than like a floating chatbot.
 - The game performs acceptably on the chosen minimum devices.
 - Persistent contributions can be moderated and stored safely.
 
@@ -315,13 +316,13 @@ Map implications:
 
 Vehicle roster, traffic density, vehicle damage, ownership, persistence and mobile controls remain open. A simple arcade vehicle model is sufficient for the first playable implementation.
 
-### Default vehicle and JULES vehicle access
+### Default vehicle and MUSEKU vehicle access
 
-**Established default vehicle:** the **Mikuta Jaltis**, an original fictional hybrid four-door compact/midsize sedan inspired by the Toyota Corolla Altis. The name and vehicle identity are original to SHIN SEKAI. Do not use Toyota branding, badges or logos, and do not present the vehicle as an actual Toyota model.
+**Established default vehicle:** the **Doyoda Aldis**, a hybrid four-door compact/midsize sedan modelled on the Toyota Corolla Altis. Vehicles follow Straits Run's convention (decided 23 December 2026, replacing the Doyoda Aldis): close look-alikes of real models with similar-sounding names, shared by both games because they are one universe. Do not use Toyota branding, badges or logos, and do not present the vehicle as an actual Toyota model. The sound-alike names still need a trademark check before a commercial release (Straits Run `pending.md`).
 
-The Mikuta Jaltis should feel ordinary, practical and recognisably suited to Singapore: right-hand drive, left-hand road use, compact proportions, four doors, a modest boot and understated trim. Its default colour is silver. It should be easy to handle and park on Sengkang's residential roads. Its hybrid identity does not require a detailed powertrain simulation; accessible arcade driving takes priority.
+The Doyoda Aldis should feel ordinary, practical and recognisably suited to Singapore: right-hand drive, left-hand road use, compact proportions, four doors, a modest boot and understated trim. Its default colour is silver. It should be easy to handle and park on Sengkang's residential roads. Its hybrid identity does not require a detailed powertrain simulation; accessible arcade driving takes priority.
 
-**Established JULES behaviour:** JULES can summon/spawn a Mikuta Jaltis for the player at a nearby valid road-side or parking location, then ride in the passenger seat. The spawn must not obstruct traffic, pedestrians, entrances, mission triggers or accessible routes. When the player exits, JULES resumes her normal companion behaviour. This is a companion convenience feature, not a vehicle ownership or economy system.
+**Established MUSEKU behaviour:** MUSEKU can summon/spawn a Doyoda Aldis for the player at a nearby valid road-side or parking location, then ride in the passenger seat. The spawn must not obstruct traffic, pedestrians, entrances, mission triggers or accessible routes. When the player exits, MUSEKU resumes her normal companion behaviour. This is a companion convenience feature, not a vehicle ownership or economy system.
 
 ## 10. Architecture and neighbourhood character
 
@@ -382,7 +383,7 @@ Before detailed environment art:
 - Which real-world facilities are retained, combined, renamed or omitted.
 - Final street register, building numbers and local landmark identities; roads use their actual names.
 - Whether a school or dedicated learning centre is needed for the TutorJulian questline.
-- Vehicle roster beyond the Mikuta Jaltis, traffic density and driving implementation scope.
+- Vehicle roster beyond the Doyoda Aldis, traffic density and driving implementation scope.
 - Detailed vehicle damage, persistence and mobile driving controls.
 
 ## 15. Reference sources
@@ -401,7 +402,7 @@ The Sengkang guide identifies four principal neighbourhoods (Rivervale, Compassv
 
 ## 1. Narrative premise
 
-JULES maintains an incomplete archive belonging to her creator. The player helps reconstruct it by exploring SHIN SEKAI, completing missions and discovering records across five domains.
+MUSEKU maintains an incomplete archive belonging to her creator. The player helps reconstruct it by exploring SHIN SEKAI, completing missions and discovering records across five domains.
 
 The larger purpose of the world is intentionally not fully explained at the beginning. The experience combines an experimental simulation, personal sandbox, living archive and a deeper mystery revealed gradually.
 
@@ -447,11 +448,13 @@ Business networking, professional relationships, referrals and business developm
 
 The domains should be introduced early through the Creator Index, but their full histories should be reserved for later questlines.
 
-## 4. JULES
+## 4. MUSEKU
 
-**Name:** Just an Unusually Logical Electronic Sidekick.
+**Name:** MUSEKU, the Multifunctional Utility System for Exploration, Knowledge and Understanding. She replaces JULES (decided 23 December 2026).
 
-JULES was created by Julian. Her records of him are incomplete, and she investigates his history alongside the player.
+**Model:** a work in progress in the `museku` repository (Blender v2). `tools/museku/export_museku_glb.py` exports it for the game. She carries the Accurova camera from `accurova-3dmodel` as her prop.
+
+MUSEKU was created by Julian. Her records of him are incomplete, and she investigates his history alongside the player.
 
 ### Personality
 - Logical and observant.
@@ -467,7 +470,7 @@ JULES was created by Julian. Her records of him are incomplete, and she investig
 - In-world companion who follows, waits, inspects, talks, leads and reacts.
 
 ### Behaviour design
-JULES is not a continuously autonomous chatbot. Use:
+MUSEKU is not a continuously autonomous chatbot. Use:
 - Authored dialogue for important story moments.
 - Event-triggered contextual responses.
 - A constrained set of permitted actions.
@@ -485,25 +488,25 @@ Julian is primarily an absent creator represented through records, photographs, 
 **Working title; provisional.**
 
 Purpose:
-- Introduce SHIN SEKAI and JULES.
+- Introduce SHIN SEKAI and MUSEKU.
 - Introduce the Creator Index and all five domains.
 - Give the player a first hands-on mission through Accurova.
 - Establish that the archive is incomplete.
-- Show that JULES is investigating her creator.
+- Show that MUSEKU is investigating her creator.
 - End with a fourth-wall revelation involving SHIN SEKAI itself.
 
 Provisional act structure:
-1. Arrival, avatar setup and meeting JULES.
+1. Arrival, avatar setup and meeting MUSEKU.
 2. Creator Index and five domains.
 3. Accurova assignment.
-4. JULES notices patterns among completed and incomplete projects.
-5. Fourth-wall discovery: a file describes the world and JULES.
+4. MUSEKU notices patterns among completed and incomplete projects.
+5. Fourth-wall discovery: a file describes the world and MUSEKU.
 
 The quest should be satisfying as a standalone introduction while motivating later exploration.
 
 ## 7. Fourth-wall direction
 
-A possible ending has JULES discover a document describing the environment they currently inhabit, including herself and the player. This should create intrigue rather than explain the entire mystery.
+A possible ending has MUSEKU discover a document describing the environment they currently inhabit, including herself and the player. This should create intrigue rather than explain the entire mystery.
 
 Example draft:
 - "Wait. This document describes the environment we're currently inhabiting."
@@ -520,7 +523,7 @@ For each domain, define:
 - Key locations.
 - Mission sequence.
 - Gameplay mechanics introduced.
-- JULES's changing understanding.
+- MUSEKU's changing understanding.
 - Facts deliberately withheld for later.
 - Questline conclusion and connection to the larger mystery.
 
@@ -583,14 +586,14 @@ The note is authored for the game, not a real quotation.
 
 ## 4. Mission flow
 
-1. **Brief:** JULES retrieves the project record and explains the shot list.
+1. **Brief:** MUSEKU retrieves the project record and explains the shot list.
 2. **Before the crowd:** Photograph venue, signage, decorations and registration.
 3. **Programme:** Capture speaker, presentation and audience reactions.
 4. **Networking:** Photograph candid interactions and community activity.
 5. **Group portrait:** Choose a position, frame the group and capture it.
 6. **Post-production cutscene:** Automated ingest-to-delivery montage.
 7. **Client feedback:** Fictional client views the gallery and gives a five-star review.
-8. **Archive update:** JULES records the completed assignment.
+8. **Archive update:** MUSEKU records the completed assignment.
 
 Target mission duration before post-production: approximately 5–8 minutes. The post-production sequence adds approximately 90–120 seconds. Total estimate should be validated in play-tests.
 
@@ -639,7 +642,7 @@ Stages:
 Illustrative cutscene figures used in dialogue may include 248 captured, 173 retained and 42 delivered. These are example values, not fixed requirements. Actual numbers should be generated consistently from the mission's capture results or clearly framed as illustrative.
 
 ### Dialogue purpose
-JULES learns:
+MUSEKU learns:
 - Capturing produces a large amount of raw material.
 - Not every technically acceptable image should be retained.
 - Batch processing creates consistency.
@@ -662,7 +665,7 @@ Example fictional review:
 **Sekai Community Partnership Council — 5/5**
 "Excellent coverage of our event. The photographs captured not just the programme, but the people and connections that made the day special. Professional, attentive and timely delivery."
 
-JULES observes that client satisfaction is part of completing professional work.
+MUSEKU observes that client satisfaction is part of completing professional work.
 
 Design principle: reviews are earned, not automatically guaranteed or demanded. This first fictional client gives five stars because the assignment met its brief. Future stories may include nuanced or constructive feedback.
 
@@ -691,13 +694,13 @@ These are future questline concepts, not player XP or permanent player progressi
 
 - Client delivery completes the assignment.
 - Shot-list completion contributes to global photography statistics.
-- Strong compositions can add a curated photography observation to JULES's journal.
+- Strong compositions can add a curated photography observation to MUSEKU's journal.
 - Optional approved public photo contributes to the community logbook.
 - Optional objectives may unlock additional dialogue or richer archive details.
 
 ## 11. Closing scene
 
-After the event, JULES reviews the completed Accurova record and notices four other major domains: teaching, software experiments, creative communities and business networking. She questions how they relate to the same creator, creating the transition to later questlines.
+After the event, MUSEKU reviews the completed Accurova record and notices four other major domains: teaching, software experiments, creative communities and business networking. She questions how they relate to the same creator, creating the transition to later questlines.
 
 ---
 
@@ -746,23 +749,23 @@ Established direction:
 - Allow arcade-style speeds above ordinary Singapore road limits, while keeping vehicle handling readable and controllable. Provisional tuning bands: normal cruising 50–70 km/h, fast arterial travel 80–110 km/h, optional arcade upper range 120–160 km/h. These are not final specifications.
 - Do not shrink the map merely because the player can drive faster. Test real-world Sengkang distances first; adjust scale only if playtesting demonstrates a pacing problem or technical constraints require it. Tune braking distance, camera look-ahead, road visibility and traffic density for the chosen speeds.
 
-Established default vehicle — Mikuta Jaltis:
-- The player's default vehicle is the **Mikuta Jaltis**, an original fictional hybrid four-door compact/midsize sedan inspired by the Toyota Corolla Altis.
-- The Mikuta Jaltis is an in-world make/model name created for SHIN SEKAI. Do not use Toyota branding, badges, logos or imply that it is an actual Toyota vehicle.
+Established default vehicle — Doyoda Aldis:
+- The player's default vehicle is the **Doyoda Aldis**, a hybrid four-door compact/midsize sedan modelled on the Toyota Corolla Altis, the same car as Straits Run's.
+- Vehicle names follow Straits Run's sound-alike convention. Do not use Toyota branding, badges, logos or imply that it is an actual Toyota vehicle.
 - Right-hand drive, following Singapore's left-hand traffic conventions.
 - Initial default colour: silver; other neutral colours may be offered later.
 - The design should read as a practical contemporary Singapore-market family sedan, not a sports or luxury car.
 - Prioritise predictable arcade handling, responsive steering, braking, acceleration, parking and entering/exiting over realistic hybrid powertrain simulation. Hybrid identity is primarily a vehicle-design/world detail unless later gameplay needs justify deeper simulation.
 
-Established JULES vehicle behaviour:
-- JULES can summon/spawn a Mikuta Jaltis for the player.
+Established MUSEKU vehicle behaviour:
+- MUSEKU can summon/spawn a Doyoda Aldis for the player.
 - Spawn it at a nearby valid road-side or parking position, never blocking traffic, pedestrians, entrances, mission triggers or accessible routes.
-- JULES accompanies the player in the passenger seat during vehicle travel.
-- On exiting, JULES returns to her normal companion-follow behaviour.
+- MUSEKU accompanies the player in the passenger seat during vehicle travel.
+- On exiting, MUSEKU returns to her normal companion-follow behaviour.
 - The summon should be a lightweight companion interaction, not a vehicle ownership, purchase or economy system.
 
 Open:
-- Number and variety of drivable cars beyond the Mikuta Jaltis.
+- Number and variety of drivable cars beyond the Doyoda Aldis.
 - Vehicle damage or no damage.
 - Parking, vehicle persistence and mission vehicle rules.
 - Traffic density and right-of-way behaviour.
@@ -802,7 +805,7 @@ Open:
 - Dialogue localisation.
 - NPC persistence across sessions.
 
-## 6. JULES companion
+## 6. MUSEKU companion
 
 Required behaviours:
 - Follow player.
@@ -829,7 +832,7 @@ Mission components:
 - World-level outcomes.
 - Replay support.
 
-No permanent player XP is planned. Mission outcomes contribute to shared world records and curated JULES knowledge.
+No permanent player XP is planned. Mission outcomes contribute to shared world records and curated MUSEKU knowledge.
 
 ## 8. Free-roam loop
 
@@ -879,7 +882,7 @@ The free-roam experience must be enjoyable without requiring mission progression
 - Keep exploration visually unobstructed.
 - Make mission objectives understandable at a glance.
 - Keep photography controls accessible.
-- Present JULES dialogue clearly without turning her into a chat window.
+- Present MUSEKU dialogue clearly without turning her into a chat window.
 - Make the persistent logbook feel like a separate, polished archive interface.
 - Support desktop and mobile layouts.
 
@@ -889,7 +892,7 @@ Candidate elements:
 - Minimal objective text.
 - Contextual interaction prompt.
 - Small minimap or navigation indicator, subject to map design.
-- JULES subtitle/status presentation.
+- MUSEKU subtitle/status presentation.
 - Camera controls when camera mode is active.
 - Vehicle controls when driving.
 - Mission progress indicator only when useful.
@@ -901,7 +904,7 @@ Exact placement and visual language remain open.
 - Subtitles should be readable and configurable.
 - Important story dialogue should be authored and timed.
 - Optional contextual dialogue should not interrupt critical player control.
-- JULES should speak and react as an in-world companion.
+- MUSEKU should speak and react as an in-world companion.
 - Dialogue can be replayed through the journal where appropriate.
 
 ## 4. Photography interface
@@ -934,18 +937,18 @@ The sequence should be skippable and use actual mission captures. It is not a pl
 
 Proposed sections:
 - **Global Logbook:** approved community entries and photographs.
-- **JULES Journal:** curated observations and memories.
+- **MUSEKU Journal:** curated observations and memories.
 - **Community Noticeboard:** moderated public notices.
 - **City Statistics:** aggregate activity and discoveries.
 
-Keep the session journal separate from public submissions and JULES's curated memories.
+Keep the session journal separate from public submissions and MUSEKU's curated memories.
 
 ## 7. First-visit onboarding
 
 - Avatar setup: random, preset or custom.
 - Nickname selection.
 - Arrival in the world.
-- Meet JULES.
+- Meet MUSEKU.
 - Basic movement and interaction tutorial.
 - Introduce Creator Index and five domains.
 - Avoid overwhelming the player with all systems at once.
@@ -1012,7 +1015,7 @@ Open requirements:
 
 The intended contrast is:
 - Realistic, detailed Singapore-inspired urban environment.
-- Stylised anime-inspired JULES.
+- Stylised anime-inspired MUSEKU.
 - Cinematic but grounded lighting.
 - Clean, restrained interface design.
 
@@ -1030,7 +1033,7 @@ Candidate visual features:
 - Street and building lighting at night.
 - Locally appropriate signage and street furniture.
 
-## 3. Character art: JULES
+## 3. Character art: MUSEKU
 
 Established direction:
 - Turquoise twin-tails.
@@ -1055,7 +1058,7 @@ Required categories:
 - Camera handling and photo capture.
 - Vehicle entry, exit and driving.
 - NPC idle, walk, talk and event behaviours.
-- JULES follow, wait, inspect, gesture, talk and react.
+- MUSEKU follow, wait, inspect, gesture, talk and react.
 - Group photo organisation.
 - Cutscene actions and transitions.
 
@@ -1078,7 +1081,7 @@ Open:
 - Exploration music approach.
 - Mission themes.
 - Story/cutscene music.
-- Whether JULES is fully voiced, partially voiced or subtitle-first.
+- Whether MUSEKU is fully voiced, partially voiced or subtitle-first.
 - Voice casting and recording pipeline.
 - Language and localisation strategy.
 
@@ -1099,7 +1102,7 @@ Candidate standards:
 - District architecture guide.
 - Building modular kit list.
 - Material library.
-- JULES character bible.
+- MUSEKU character bible.
 - Player/NPC style guide.
 - Animation inventory.
 - Lighting and weather reference sheets.
@@ -1129,7 +1132,7 @@ Potential components, subject to validation:
 - D1 for structured persistent data.
 - R2 for submitted images and other media.
 - Durable Objects only where coordinated state or real-time behaviour is genuinely needed.
-- Server-side LLM integration for constrained JULES contextual behaviour.
+- Server-side LLM integration for constrained MUSEKU contextual behaviour.
 - Zod or equivalent schema validation.
 
 These are candidates, not approved technology choices.
@@ -1153,7 +1156,7 @@ Candidate data entities:
 - Moderation status and reports.
 - Noticeboard posts.
 - Aggregate city statistics.
-- Curated JULES memories/journal entries.
+- Curated MUSEKU memories/journal entries.
 - Client/project records within fictional mission content.
 
 Avoid collecting unnecessary personal information. A public nickname is not identity verification.
@@ -1171,7 +1174,7 @@ Proposed flow:
 
 Do not upload every in-game capture automatically. Client delivery inside a fictional mission is separate from public community publication.
 
-## 6. JULES AI architecture
+## 6. MUSEKU AI architecture
 
 - Important narrative dialogue remains authored.
 - Contextual AI is event-triggered, not continuously running.
@@ -1241,7 +1244,7 @@ Before implementation:
 - Validate landscape presentation, safe areas, orientation changes and browser audio policies.
 - Prototype character movement and camera.
 - Test asset streaming and image submission.
-- Test JULES event-driven dialogue and fallback.
+- Test MUSEKU event-driven dialogue and fallback.
 - Validate hosting costs and storage assumptions.
 
 ---
@@ -1271,7 +1274,7 @@ Complete pre-production and validate a vertical slice before scaling the world o
 - Mobile landscape layout, safe-area handling and orientation prompt.
 - Player movement and camera on both input types.
 - Basic collision and interaction.
-- JULES prototype with follow/wait/inspect behaviours.
+- MUSEKU prototype with follow/wait/inspect behaviours.
 - One representative building and street segment.
 - Basic photo capture.
 - Desktop and mobile performance tests.
@@ -1280,7 +1283,7 @@ Complete pre-production and validate a vertical slice before scaling the world o
 Build a small, polished segment containing:
 - A small portion of the neighbourhood.
 - Player avatar and onboarding.
-- JULES companion.
+- MUSEKU companion.
 - A few NPCs.
 - Community event venue.
 - Complete Accurova mission.
@@ -1304,7 +1307,7 @@ Build a small, polished segment containing:
 - TheBooleanJulian.
 - XYMIKU.39.
 - BNI.
-- Integrate JULES's evolving archive and the overarching mystery.
+- Integrate MUSEKU's evolving archive and the overarching mystery.
 
 The order and scope of these questlines remain open.
 
@@ -1318,7 +1321,7 @@ The order and scope of these questlines remain open.
 ## 3. Vertical-slice acceptance criteria
 
 - Player can enter the scene and move reliably.
-- JULES can follow, wait, inspect and deliver contextual dialogue.
+- MUSEKU can follow, wait, inspect and deliver contextual dialogue.
 - Player can complete a short photography assignment.
 - Photographs can be reviewed.
 - Post-production montage shows the complete workflow without requiring manual editing.
@@ -1335,7 +1338,7 @@ The order and scope of these questlines remain open.
 |---|---|
 | Scope expands before core loop is proven | Vertical slice and explicit MVP boundaries |
 | Browser 3D performance | Early device benchmarks and asset budgets |
-| JULES AI latency or inconsistency | Authored dialogue, constrained actions and fallback |
+| MUSEKU AI latency or inconsistency | Authored dialogue, constrained actions and fallback |
 | Moderation burden | Opt-in publishing, rate limits and review workflow |
 | Map production cost | Reusable modular kits and limited interiors |
 | Narrative factual inaccuracies | Story provenance records |
@@ -1346,7 +1349,7 @@ The order and scope of these questlines remain open.
 1. Produce an annotated Sengkang reference map and a scoped first playable area.
 2. Define the MVP player journey and exact vertical-slice acceptance criteria.
 3. Specify desktop and mobile controls for on-foot, photography and driving.
-4. Establish player and JULES state/interaction diagrams.
+4. Establish player and MUSEKU state/interaction diagrams.
 5. Audit the current codebase and deployment environment before finalising technical choices.
 6. Prototype the same representative scene on desktop and mobile to validate rendering, input, loading and performance.
 
@@ -1367,10 +1370,10 @@ The order and scope of these questlines remain open.
 - The first playable district is based on major Sengkang roads, with their actual place names and authored detail.
 - Places keep their actual names: Sengkang and its neighbourhoods Rivervale, Compassvale, Anchorvale and Fernvale, plus Punggol and Buangkok. Businesses, brands and people stay fictional.
 - The first map should be geographically recognisable in its road structure rather than compressed into an arbitrary small arena.
-- The default car is the fictional **Mikuta Jaltis**, a right-hand-drive hybrid compact/midsize sedan inspired by the role and proportions of a Corolla Altis, without Toyota branding.
+- The default car is the fictional **Doyoda Aldis**, a right-hand-drive hybrid compact/midsize sedan inspired by the role and proportions of a Corolla Altis, without Toyota branding.
 - Driving is an optional traversal activity alongside on-foot exploration; handling is arcade-oriented.
 - Photography is a signature non-combat mechanic.
-- JULES (Just an Unusually Logical Electronic Sidekick) is the turquoise-twintailed companion created by Julian, with incomplete records who investigates the player's history alongside them.
+- MUSEKU (Just an Unusually Logical Electronic Sidekick) is the turquoise-twintailed companion created by Julian, with incomplete records who investigates the player's history alongside them.
 - The first autobiographical questline introduces Accurova; later questlines can cover Educare4u/TutorJulian and TheBooleanJulian projects. SHIN SEKAI itself is a fourth-wall-breaking element.
 - The Accurova opening assignment is fictional, community-based and composition-focused. Post-processing is streamlined into an automated cutscene-like sequence, followed by client delivery and positive client feedback.
 - Session identity/avatar details are temporary; the shared world logbook/archive is the persistent progression concept.
@@ -1381,7 +1384,7 @@ The first vertical slice should prove the complete experience in a small represe
 
 1. Enter the world and complete basic onboarding.
 2. Move and interact on foot on desktop and mobile.
-3. Meet and use JULES (follow, wait, inspect, contextual dialogue).
+3. Meet and use MUSEKU (follow, wait, inspect, contextual dialogue).
 4. Reach the fictional community venue.
 5. Complete the Accurova composition assignment using the in-world camera.
 6. Review selected photographs.
@@ -1401,7 +1404,7 @@ SHIN SEKAI and STRAITS RUN are separate products. Shared modules may include bro
 - Exact world scale and district expansion boundaries after real-distance validation.
 - Player movement/animation details and accessibility controls.
 - NPC density, routine depth and dialogue localisation.
-- Vehicle roster beyond the Mikuta Jaltis; damage, parking and vehicle persistence.
+- Vehicle roster beyond the Doyoda Aldis; damage, parking and vehicle persistence.
 - Whether driving is included in the first vertical slice.
 - Exact public logbook submission, moderation and persistence rules.
 - Questline order and full narrative chronology.
