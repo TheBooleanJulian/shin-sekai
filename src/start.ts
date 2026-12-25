@@ -1,18 +1,15 @@
 // Where a drive starts and how the car is put on a road, the way Straits Run does it (its src/main.ts, putAt and inTown).
 // No browser APIs here, so the tests can check it on the real map.
-import { placeOf } from '@tbj/straits-run/game/places.ts';
-import { EDGE, LANE_W } from '@tbj/straits-run/game/streets.ts';
-import { frameAt, levelAt, type Frame, type Strip, type StripIndex } from '@tbj/straits-run/roads/strip.ts';
-import type { Car } from '@tbj/straits-run/vehicle/car.ts';
+import { EDGE, LANE_W } from '@tbj/world/game/streets.ts';
+import { frameAt, levelAt, type Frame, type Strip, type StripIndex } from '@tbj/world/roads/strip.ts';
+import type { Car } from '@tbj/world/vehicle/car.ts';
 
 /** A spot on a road: the strip, metres along it, and on a two-way street whether the car faces against the strip's direction. */
 export interface OnRoad { strip: Strip; s: number; back?: boolean }
 
-/** Straits Run's own start in Sengkang town (its "Sengkang East Way" start place), so both games begin on the same spot. */
-export function startSpot(): { x: number; z: number; name: string } {
-  const st = placeOf('sengkang-town').street; if (!st) throw new Error("Straits Run's places no longer list a Sengkang street start");
-  return st;
-}
+/** Where the drive begins: Sengkang East Way, the same spot as Straits Run's Sengkang start, in map metres. */
+export const START = { x: 8098, z: -6261, name: 'Sengkang East Way' };
+export const startSpot = () => START;
 
 /** The road nearest a point, preferring the named street. The map squares round it must be loaded. */
 export function onStreet(all: StripIndex, x: number, z: number, name?: string): OnRoad | null {

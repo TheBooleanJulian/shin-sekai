@@ -6,7 +6,7 @@ Browser-based third-person exploration game set in Sengkang, a Singapore heartla
 Walking, dialogue, missions and cutscenes come later. The two games are one universe and one map.
 
 - [Launch plan](docs/plans/2026-12-22-web-launch.md)
-- [Keeping the map and engine in step with Straits Run](docs/plans/2026-12-25-map-sync.md)
+- [Sharing the map and engine with Straits Run](docs/plans/2026-12-25-map-sync.md)
 - [Game design document](SHIN_SEKAI_GDD_v1_9.md)
 
 ```
@@ -21,29 +21,29 @@ Drive with WASD or arrows, Space for the handbrake, C to change camera, R to go 
 N to mute, Esc to pause. Touch and gamepads work too. The drive starts on Sengkang East Way, Straits Run's own Sengkang
 start. In the address: `?at=x,z` (map metres, as Straits Run's F3 shows them) starts on the road nearest that spot.
 
-## Map and engine: Straits Run's, unchanged
+## Map and engine: shared with Straits Run
 
-`packages/straits-run/` (imported as `@tbj/straits-run`), `public/map/` and `public/roads/` are copies of Straits Run's
-engine and built map, made by `npm run sync:straits-run -- <path to a straits-run checkout>`.
-`packages/straits-run/SYNC.json` says which commit they came from, and `tests/sync.test.ts` fails if any of them is edited
-here. To change the map or the engine, change Straits Run (a pull request into its `dev`), then sync again. Shin Sekai's
-own code (`src/`) only puts the pieces together. See the [map sync plan](docs/plans/2026-12-25-map-sync.md).
+The engine and the map come from [tbj-world](https://github.com/TheBooleanJulian/tbj-world), imported as `@tbj/world`
+and pinned to one commit in `package.json`. It is the same world Straits Run runs on. `npm run world:assets` (run before
+dev, build and test) copies its built map into `public/map/` and `public/roads/`, which are kept out of git. To change the
+map or the engine, open a pull request into `tbj-world`'s `dev`, written so both games keep working, then move both games
+to the new commit. Shin Sekai's own code (`src/`) only puts the pieces together. See the
+[map sync plan](docs/plans/2026-12-25-map-sync.md).
 
 The map is OpenStreetMap data under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
-(© OpenStreetMap contributors), with heights from Copernicus DEM GLO-30; details in
-`packages/straits-run/MAP-LICENSE.md`. It must stay publicly downloadable while the game is public. **Keep our own content
-in separate files.**
+(© OpenStreetMap contributors), with heights from Copernicus DEM GLO-30; details in tbj-world's
+`data/roads/LICENSE.md`. It must stay publicly downloadable while the game is public. **Keep our own content in separate
+files.**
 
 ## Where things are
 
 | Folder | Contents |
 |---|---|
-| `src/main.ts` | The game loop: Straits Run's world, wired for exploring |
+| `src/main.ts` | The game loop: the shared world, wired for exploring |
 | `src/start.ts`, `src/car.ts` | Where the drive starts, and the Aldis's softer town tune |
 | `src/companion/` | MUSEKU |
 | `src/ui/` | Styles |
-| `packages/straits-run/` | Straits Run's engine, copied unchanged. Don't edit it here |
-| `tools/` | The sync script and MUSEKU's export script |
+| `tools/` | MUSEKU's export script |
 | `public/models/` | `museku/museku.glb` (from the `museku` repository) and `props/accurova-camera.glb` (from `accurova-3dmodel`) |
 
 ## Models

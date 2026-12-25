@@ -2,7 +2,7 @@
 // baseline: the town car should be calmer without losing the handbrake turn or tight steering.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { TUNER } from '../packages/straits-run/src/vehicle/spec.ts';
+import { TUNER } from '@tbj/world/vehicle/spec.ts';
 import { TOWN_CAR } from '../src/car.ts';
 import { free, STEP, track } from './drive.ts';
 

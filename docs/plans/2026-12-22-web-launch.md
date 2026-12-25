@@ -12,6 +12,7 @@ Expressway (TPE) is the stretch both games use.
    made driving optional.
 2. **Stack:** Three.js, TypeScript, Vite and Rapier, with plain HTML menus. No React or Zustand for now.
 3. **Sharing:** prove driving inside Straits Run, then extract a small versioned package. No direct imports between games.
+   Done on 25 December 2026: the package is `tbj-world`.
 4. **Repository:** public (Julian's decision, 22 December 2026, replacing the earlier plan to start private). Keep private story
    sources, real names and personal details out of the repository.
 
@@ -66,6 +67,6 @@ Later: AI dialogue, traffic, weather, the LRT and the other four questlines.
   takes about 3.7 s; it stops from 60 km/h in about 26 m; the handbrake turn and a 5 m turning radius at 20 km/h stay.
   `tests/handling.test.ts` checks these with the game's physics. Nobody has driven it in a browser yet.
 
-**25 December 2026, Julian:** Shin Sekai mirrors Straits Run's map and engine, and the other way round. Shin Sekai now runs
-on a pinned, unchanged copy of Straits Run 0.27.2 (engine and built map) and starts on Sengkang East Way; its own town
-builder and Overpass importer are gone. How the two stay in step is in `2026-12-25-map-sync.md`.
+**25 December 2026, Julian:** Shin Sekai mirrors Straits Run's map and engine, and the other way round. Both games now
+run on one shared world, `TheBooleanJulian/tbj-world` (Straits Run 0.27.2's engine and built map), and Shin Sekai starts
+on Sengkang East Way; its own town builder and Overpass importer are gone. Details in `2026-12-25-map-sync.md`.

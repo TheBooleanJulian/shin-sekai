@@ -4,5 +4,5 @@
     "strict": true, "noEmit": true, "skipLibCheck": true, "allowImportingTsExtensions": true, "resolveJsonModule": true,
     "erasableSyntaxOnly": true, "verbatimModuleSyntax": true, "noUnusedLocals": true, "types": ["vite/client"]
   },
-  "include": ["src", "packages/straits-run/src", "packages/straits-run/shared"]
+  "include": ["src"]
 }
