@@ -67,6 +67,10 @@ Later: AI dialogue, traffic, weather, the LRT and the other four questlines.
   takes about 3.7 s; it stops from 60 km/h in about 26 m; the handbrake turn and a 5 m turning radius at 20 km/h stay.
   `tests/handling.test.ts` checks these with the game's physics. Nobody has driven it in a browser yet.
 
+- **25 December 2026:** Straits Run 0.30 retuned the Aldis itself to about 100 kW and a planted rear, so its own car no
+  longer slides on lift-off (about 5 degrees). The town tune now keeps 95% of that pull instead of 42% of the old engine;
+  0 to 60 km/h takes about 3.8 s and lifting off drifts about 2.5 degrees.
+
 **25 December 2026, Julian:** Shin Sekai mirrors Straits Run's map and engine, and the other way round. Both games now
-run on one shared world, `TheBooleanJulian/thebooleanjulian-world` (Straits Run 0.27.2's engine and built map), and Shin Sekai starts
+run on one shared world, `TheBooleanJulian/thebooleanjulian-world` (Straits Run's engine and built map, 0.31.2 as of 25 December), and Shin Sekai starts
 on Sengkang East Way; its own town builder and Overpass importer are gone. Details in `2026-12-25-map-sync.md`.

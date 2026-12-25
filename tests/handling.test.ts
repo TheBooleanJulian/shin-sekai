@@ -14,9 +14,10 @@ async function liftOff(spec: typeof TUNER) {
 }
 
 
-test('lifting off mid-corner no longer swings the rear round', async () => {
-  assert.ok(await liftOff(TUNER) > 30, 'baseline changed: Straits Run\'s car used to slide here');
-  const town = await liftOff(TOWN_CAR); assert.ok(town < 10, `${town.toFixed(1)} degrees`);
+test('lifting off mid-corner keeps the rear planted', async () => {
+  // Straits Run's own car stopped sliding here in its 0.30 retune (about 5 degrees); the town car must stay at least as calm.
+  const base = await liftOff(TUNER), town = await liftOff(TOWN_CAR);
+  assert.ok(town < 10 && town <= base, `${town.toFixed(1)} degrees against Straits Run's ${base.toFixed(1)}`);
 });
 
 test('pulls away gently but still keeps up with town traffic', async () => {
