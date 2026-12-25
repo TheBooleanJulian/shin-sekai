@@ -37,8 +37,8 @@ Later: AI dialogue, traffic, weather, the LRT and the other four questlines.
 
 | Gap | Approach |
 |---|---|
-| Town roads | LTA Road Section Line (Singapore Open Data Licence, attribution required). Heights, lanes and junction shapes partly by hand |
-| Buildings | Generic HDB kits first. OpenStreetMap footprints need an ODbL review |
+| Town roads | Straits Run's island map, which has every street, building and junction in Sengkang (from 25 December 2026, see `2026-12-25-map-sync.md`) |
+| Buildings | Straits Run's buildings from OpenStreetMap footprints (ODbL, kept publicly downloadable) |
 | MUSEKU and people | Model in progress in the `museku` repository (exported to `public/models/museku/`); rig, animations and expressions still needed; clearly distinct from Miku. Largest art gap |
 | Story | Full script for the opening questline, with Julian's fact check |
 | Hosting | Cloudflare Workers; files over 25 MiB in R2 |
@@ -65,3 +65,7 @@ Later: AI dialogue, traffic, weather, the LRT and the other four questlines.
   lifting off mid-corner at 70 km/h now drifts about 2 degrees where Straits Run's settings slide about 50; 0 to 60 km/h
   takes about 3.7 s; it stops from 60 km/h in about 26 m; the handbrake turn and a 5 m turning radius at 20 km/h stay.
   `tests/handling.test.ts` checks these with the game's physics. Nobody has driven it in a browser yet.
+
+**25 December 2026, Julian:** Shin Sekai mirrors Straits Run's map and engine, and the other way round. Shin Sekai now runs
+on a pinned, unchanged copy of Straits Run 0.27.2 (engine and built map) and starts on Sengkang East Way; its own town
+builder and Overpass importer are gone. How the two stay in step is in `2026-12-25-map-sync.md`.
