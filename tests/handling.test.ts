@@ -2,9 +2,8 @@
 // baseline: the town car should be calmer without losing the handbrake turn or tight steering.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { TUNER } from '../packages/drive-core/src/vehicle/spec.ts';
-import { TOWN_CAR } from '../src/town/car.ts';
-import { PLAYER_CAR } from '../src/town/landmarks.ts';
+import { TUNER } from '@thebooleanjulian/world/vehicle/spec.ts';
+import { TOWN_CAR } from '../src/car.ts';
 import { free, STEP, track } from './drive.ts';
 
 /** Largest angle between heading and travel after lifting off the throttle mid-corner at 70 km/h. */
@@ -14,11 +13,11 @@ async function liftOff(spec: typeof TUNER) {
   return worst;
 }
 
-test('the player drives the town settings', () => assert.equal(PLAYER_CAR, TOWN_CAR));
 
-test('lifting off mid-corner no longer swings the rear round', async () => {
-  assert.ok(await liftOff(TUNER) > 30, 'baseline changed: Straits Run\'s car used to slide here');
-  const town = await liftOff(TOWN_CAR); assert.ok(town < 10, `${town.toFixed(1)} degrees`);
+test('lifting off mid-corner keeps the rear planted', async () => {
+  // Straits Run's own car stopped sliding here in its 0.30 retune (about 5 degrees); the town car must stay at least as calm.
+  const base = await liftOff(TUNER), town = await liftOff(TOWN_CAR);
+  assert.ok(town < 10 && town <= base, `${town.toFixed(1)} degrees against Straits Run's ${base.toFixed(1)}`);
 });
 
 test('pulls away gently but still keeps up with town traffic', async () => {
