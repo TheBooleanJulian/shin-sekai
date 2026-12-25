@@ -1,8 +1,8 @@
 // Where a drive starts and how the car is put on a road, the way Straits Run does it (its src/main.ts, putAt and inTown).
 // No browser APIs here, so the tests can check it on the real map.
-import { EDGE, LANE_W } from '@tbj/world/game/streets.ts';
-import { frameAt, levelAt, type Frame, type Strip, type StripIndex } from '@tbj/world/roads/strip.ts';
-import type { Car } from '@tbj/world/vehicle/car.ts';
+import { EDGE, LANE_W } from '@thebooleanjulian/world/game/streets.ts';
+import { frameAt, levelAt, type Frame, type Strip, type StripIndex } from '@thebooleanjulian/world/roads/strip.ts';
+import type { Car } from '@thebooleanjulian/world/vehicle/car.ts';
 
 /** A spot on a road: the strip, metres along it, and on a two-way street whether the car faces against the strip's direction. */
 export interface OnRoad { strip: Strip; s: number; back?: boolean }

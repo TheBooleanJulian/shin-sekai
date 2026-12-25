@@ -1,8 +1,8 @@
 // Drives a car on flat ground without a browser, for the handling tests. Same physics and time step as the game.
 import RAPIER from '@dimforge/rapier3d-compat';
-import { GROUP } from '@tbj/world/roads/collision.ts';
-import { Car, rotate, type Controls } from '@tbj/world/vehicle/car.ts';
-import type { VehicleSpec } from '@tbj/world/vehicle/spec.ts';
+import { GROUP } from '@thebooleanjulian/world/roads/collision.ts';
+import { Car, rotate, type Controls } from '@thebooleanjulian/world/vehicle/car.ts';
+import type { VehicleSpec } from '@thebooleanjulian/world/vehicle/spec.ts';
 
 export const STEP = 1 / 120;
 const KMH = 1 / 3.6;

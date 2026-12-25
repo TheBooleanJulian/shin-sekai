@@ -7,7 +7,7 @@ Read `docs/plans/2026-12-25-map-sync.md` first, then `docs/plans/2026-12-22-web-
 
 ## Where things stand
 
-- **One world with Straits Run.** The engine and map come from `TheBooleanJulian/tbj-world` (`@tbj/world`), pinned in
+- **One world with Straits Run.** The engine and map come from `TheBooleanJulian/thebooleanjulian-world` (`@thebooleanjulian/world`), pinned in
   `package.json`. `npm run world:assets` copies the built map into `public/map/` and `public/roads/` (not in git).
 - **The game:** `src/main.ts` wires the shared world (expressways, streets, buildings, furniture, trees, signs, ground,
   water, hills, minimap and full map) for exploring. `src/start.ts` starts on Sengkang East Way or `?at=x,z`. `src/car.ts`
@@ -17,7 +17,7 @@ Read `docs/plans/2026-12-25-map-sync.md` first, then `docs/plans/2026-12-22-web-
 
 ## What is not done
 
-1. **tbj-world must be public** before any build outside this environment can install it.
+1. **thebooleanjulian-world must be public** before any build outside this environment can install it.
 2. **A drive in a browser**, on desktop and a mid-range phone: `npm run dev`. How it looks, the frame rate in town and
    MUSEKU's look all need checking.
 3. **Open decisions for Julian** (in the map sync plan): whether street traffic, buses, lights and weather come across
@@ -27,6 +27,6 @@ Read `docs/plans/2026-12-25-map-sync.md` first, then `docs/plans/2026-12-22-web-
 
 ## Notes for the next agent
 
-- Engine or map changes go to `tbj-world` in a pull request into its `dev`; then move the pin here.
+- Engine or map changes go to `thebooleanjulian-world` in a pull request into its `dev`; then move the pin here.
 - Straits Run's handling was approved by Julian on 22 December 2026; don't retune its car. Shin Sekai's tune is its own.
-- Follow `AGENTS.md` in `TheBooleanJulian/tbj-brand`. This repository is public: no secrets or personal data.
+- Follow `AGENTS.md` in `TheBooleanJulian/thebooleanjulian-brand`. This repository is public: no secrets or personal data.

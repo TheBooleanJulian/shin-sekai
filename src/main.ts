@@ -1,32 +1,32 @@
 // Shin Sekai on Straits Run's map: the same island, streets, buildings, junctions, water and hills, starting in Sengkang.
-// Everything under @tbj/world is the engine and map that Shin Sekai shares with Straits Run (TheBooleanJulian/tbj-world);
+// Everything under @thebooleanjulian/world is the engine and map that Shin Sekai shares with Straits Run (TheBooleanJulian/thebooleanjulian-world);
 // this file only puts it together for exploring, with MUSEKU beside the car. No races, tolls, traffic or online play yet.
 import './ui/style.css';
 import * as THREE from 'three';
 import RAPIER from '@dimforge/rapier3d-compat';
-import { CarSound } from '@tbj/world/audio/carsound.ts';
-import { ENGINES } from '@tbj/world/audio/synth.ts';
-import { ChaseCamera } from '@tbj/world/core/chase.ts';
-import { loadSettings, QUALITY, saveSettings, type Preset, type Time } from '@tbj/world/core/quality.ts';
-import { Sky } from '@tbj/world/core/sky.ts';
-import { Buildings } from '@tbj/world/game/buildings.ts';
-import { Furniture } from '@tbj/world/game/furniture.ts';
-import { Ground } from '@tbj/world/game/ground.ts';
-import { Island } from '@tbj/world/game/island.ts';
-import { LAND } from '@tbj/world/game/mapfile.ts';
-import { describe, loadNetwork } from '@tbj/world/game/network.ts';
-import { Scenery } from '@tbj/world/game/scenery.ts';
-import { Signs } from '@tbj/world/game/signs.ts';
-import { Solids } from '@tbj/world/game/solids.ts';
-import { StreetWorld } from '@tbj/world/game/street-world.ts';
-import { RoadWorld } from '@tbj/world/game/world.ts';
-import { Input } from '@tbj/world/input/input.ts';
-import { GRASS } from '@tbj/world/roads/land.ts';
-import { Atlas } from '@tbj/world/ui/atlas.ts';
-import { Minimap } from '@tbj/world/ui/minimap.ts';
-import { Car, rotate } from '@tbj/world/vehicle/car.ts';
-import { CarModel } from '@tbj/world/vehicle/model.ts';
-import { Skids } from '@tbj/world/vehicle/skids.ts';
+import { CarSound } from '@thebooleanjulian/world/audio/carsound.ts';
+import { ENGINES } from '@thebooleanjulian/world/audio/synth.ts';
+import { ChaseCamera } from '@thebooleanjulian/world/core/chase.ts';
+import { loadSettings, QUALITY, saveSettings, type Preset, type Time } from '@thebooleanjulian/world/core/quality.ts';
+import { Sky } from '@thebooleanjulian/world/core/sky.ts';
+import { Buildings } from '@thebooleanjulian/world/game/buildings.ts';
+import { Furniture } from '@thebooleanjulian/world/game/furniture.ts';
+import { Ground } from '@thebooleanjulian/world/game/ground.ts';
+import { Island } from '@thebooleanjulian/world/game/island.ts';
+import { LAND } from '@thebooleanjulian/world/game/mapfile.ts';
+import { describe, loadNetwork } from '@thebooleanjulian/world/game/network.ts';
+import { Scenery } from '@thebooleanjulian/world/game/scenery.ts';
+import { Signs } from '@thebooleanjulian/world/game/signs.ts';
+import { Solids } from '@thebooleanjulian/world/game/solids.ts';
+import { StreetWorld } from '@thebooleanjulian/world/game/street-world.ts';
+import { RoadWorld } from '@thebooleanjulian/world/game/world.ts';
+import { Input } from '@thebooleanjulian/world/input/input.ts';
+import { GRASS } from '@thebooleanjulian/world/roads/land.ts';
+import { Atlas } from '@thebooleanjulian/world/ui/atlas.ts';
+import { Minimap } from '@thebooleanjulian/world/ui/minimap.ts';
+import { Car, rotate } from '@thebooleanjulian/world/vehicle/car.ts';
+import { CarModel } from '@thebooleanjulian/world/vehicle/model.ts';
+import { Skids } from '@thebooleanjulian/world/vehicle/skids.ts';
 import { TOWN_CAR } from './car.ts';
 import { Museku } from './companion/museku.ts';
 import { startSpot, onStreet, placeOnRoad, type OnRoad } from './start.ts';
@@ -43,7 +43,7 @@ async function boot() {
   const settings = loadSettings(), params = new URLSearchParams(location.search);
   $('status').textContent = 'Loading the roads…'; const net = await loadNetwork('/roads/network.bin');
   $('status').textContent = 'Loading the map…'; const island = await Island.load(net), city = new Buildings(island.ground);
-  for (const id of ['credit', 'credit2']) { const a = (href: string, t: string) => Object.assign(document.createElement('a'), { href, textContent: t, target: '_blank', rel: 'noopener' }); $(id).append('Map data © ', a(net.source.attributionUrl, net.source.provider), ', available under the ', a(net.source.licenceUrl, net.source.licence), ', from ', a('https://github.com/TheBooleanJulian/tbj-world/tree/main/data/roads', 'TBJ World'), '. The lie of the land comes from Copernicus DEM GLO-30. Trees and many building heights are invented.'); }
+  for (const id of ['credit', 'credit2']) { const a = (href: string, t: string) => Object.assign(document.createElement('a'), { href, textContent: t, target: '_blank', rel: 'noopener' }); $(id).append('Map data © ', a(net.source.attributionUrl, net.source.provider), ', available under the ', a(net.source.licenceUrl, net.source.licence), ', from ', a('https://github.com/TheBooleanJulian/thebooleanjulian-world/tree/main/data/roads', 'TheBooleanJulian World'), '. The lie of the land comes from Copernicus DEM GLO-30. Trees and many building heights are invented.'); }
 
   const canvas = $<HTMLCanvasElement>('view');
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: QUALITY[settings.quality].antialias, powerPreference: 'high-performance' });

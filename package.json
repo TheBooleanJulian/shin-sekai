@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.ts",
-    "world:assets": "node node_modules/@tbj/world/tools/assets.mjs public",
+    "world:assets": "node node_modules/@thebooleanjulian/world/tools/assets.mjs public",
     "predev": "npm run -s world:assets",
     "prebuild": "npm run -s world:assets",
     "pretest": "npm run -s world:assets",
@@ -21,7 +21,7 @@
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.21.0",
     "three": "^0.188.0",
-    "@tbj/world": "git+https://github.com/TheBooleanJulian/tbj-world.git#98e200af0bb125410ee8555061ce9a50ce70bc5e"
+    "@thebooleanjulian/world": "git+https://github.com/TheBooleanJulian/thebooleanjulian-world.git#430699d8bb6250373bd1dd63b692991c2442da6b"
   },
   "devDependencies": {
     "@types/three": "^0.188.0",
